@@ -1,0 +1,21 @@
+{
+  "overview": "A multi-page marriage bureau website with a profile gallery, smart filtering by gender, age, religion and location, and detailed profile views.",
+  "features": [
+    "Profile gallery with cards showing photo, name, age, religion, and location",
+    "Filter controls by gender, age range, religion, and location",
+    "Full profile detail page with complete information and bio",
+    "Home page with hero section and call-to-action",
+    "About page with bureau mission and contact info",
+    "Mobile-responsive navigation with hamburger menu",
+    "10+ sample profiles included"
+  ],
+  "category": "showcase",
+  "tags": [
+    "marriage-bureau",
+    "profiles",
+    "matchmaking",
+    "multi-page",
+    "filtering"
+  ],
+  "last_updated": "2026-04-10T11:38:54.853Z"
+}

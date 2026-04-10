@@ -1,0 +1,24 @@
+// Version: 1.0.0
+type Nat__490723111 = Nat__920180692;
+type Nat__920180692 = Nat;
+type ProfileId__736299285 = Nat;
+type Profile__469549097 =
+  {
+    age : Nat;
+    bio : Text;
+    gender : Text;
+    id : ProfileId__736299285;
+    location : Text;
+    name : Text;
+    photoUrl : Text;
+    religion : Text
+  };
+actor {
+  stable var nextProfileId : Nat;
+  stable profiles :
+    {
+      var blockIndex : Nat__490723111;
+      var blocks : [var [var ?Profile__469549097]];
+      var elementIndex : Nat__490723111
+    }
+};

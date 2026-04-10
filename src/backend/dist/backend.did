@@ -1,0 +1,18 @@
+type ProfileId = nat;
+type Profile = 
+ record {
+   age: nat;
+   bio: text;
+   gender: text;
+   id: ProfileId;
+   location: text;
+   name: text;
+   photoUrl: text;
+   religion: text;
+ };
+service : {
+  filterProfiles: (gender: opt text, minAge: opt nat, maxAge: opt nat,
+   religion: opt text, location: opt text) -> (vec Profile) query;
+  getProfile: (id: ProfileId) -> (opt Profile) query;
+  getProfiles: () -> (vec Profile) query;
+}
